@@ -1,0 +1,34 @@
+### Public products
+GET http://localhost:8080/api/products
+
+### Create category (SUPER ADMIN)
+POST http://localhost:8080/api/categories
+Authorization: Basic c3VwZXJhZG1pbjpzdXBlcjEyMw==
+Content-Type: application/json
+
+{"name":"Stationery"}
+
+### Create product (ADMIN)
+POST http://localhost:8080/api/products
+Authorization: Basic YWRtaW46YWRtaW4xMjM=
+Content-Type: application/json
+
+{"name":"Notebook","description":"A ruled notebook","price":75.00,"enabled":true,"category":{"id":1}}
+
+### Set stock
+PUT http://localhost:8080/api/inventory/1
+Authorization: Basic YWRtaW46YWRtaW4xMjM=
+Content-Type: application/json
+
+{"quantity":20}
+
+### Add item to cart (USER)
+POST http://localhost:8080/api/cart
+Authorization: Basic dXNlcjp1c2VyMTIz
+Content-Type: application/json
+
+{"productId":1,"quantity":2}
+
+### Checkout (USER)
+POST http://localhost:8080/api/checkout
+Authorization: Basic dXNlcjp1c2VyMTIz

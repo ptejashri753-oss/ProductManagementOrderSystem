@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management & Order Processing</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Product Management & Order Processing</h1>
+        <p>Browse products and manage your cart</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Products</h2>
+            <div id="products" class="products">
+                Loading products...
+            </div>
+        </section>
+
+        <section>
+            <h2>Customer Login</h2>
+
+            <div class="login" id="loginSection">
+                <label>
+                    Username
+                    <input type="text" id="username" placeholder="Enter username">
+                </label>
+
+                <label>
+                    Password
+                    <input type="password" id="password" placeholder="Enter password">
+                </label>
+
+                <button onclick="saveLogin()">Sign in</button>
+            </div>
+
+            <div id="userSection" style="display:none;">
+                <h3 id="welcomeMessage"></h3>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section>
+            <h2>Shopping Cart</h2>
+
+            <div id="cart">
+                Please sign in to view your cart.
+            </div>
+
+            <button onclick="checkout()">Place Order</button>
+        </section>
+
+        <section>
+            <h2>My Order History</h2>
+
+<button id="ordersButton" onclick="loadOrders()">View My Orders</button>
+            <div id="orders">
+                Please sign in to view your orders.
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/app.js"></script>
+
+</body>
+</html>
